@@ -10,20 +10,22 @@
 
 <p align="center">
   <a href="https://github.com/bmark93/Travia-Studio/releases/latest">
-    <strong>⬇️ Letöltés — v1.0.0 (macOS &amp; Windows)</strong>
+    <strong>⬇️ Letöltés — v1.7.0 (macOS &amp; Windows)</strong>
   </a>
 </p>
 
 ---
 
-## Letöltések (v1.0.0)
+## Letöltések (v1.7.0)
 
-Minden szükséges komponens (a 3D TV stúdió, a beágyazott szerver, a mobil kontroller és a 240 beépített magyar/angol kérdés) benne van a csomagban. **Sem Node.js-t, sem Godot-ot, sem Terminalt nem kell telepíteni!**
+Minden szükséges komponens (a 3D TV stúdió, a beágyazott szerver, a mobil kontroller és a **2,478 beépített magyar/angol kérdés**) benne van a csomagban. **Sem Node.js-t, sem Godot-ot, sem Terminalt nem kell telepíteni!**
 
 | Platform | Fájl | Telepítés |
 | :--- | :--- | :--- |
-| **macOS** *(Apple Silicon M1–M4)* | [`Travia-v1.0.0-mac.dmg`](https://github.com/bmark93/Travia-Studio/releases/download/v1.0.0/Travia-v1.0.0-mac.dmg) | Nyisd meg a `.dmg`-t → húzd a **Travia** appot az **Applications** mappába → indítsd el! |
-| **Windows** *(64-bit)* | [`Travia-v1.0.0-win64.zip`](https://github.com/bmark93/Travia-Studio/releases/download/v1.0.0/Travia-v1.0.0-win64.zip) | Csomagold ki a `.zip`-et egy tetszőleges mappába → indítsd el a **`Travia.exe`** fájlt! |
+| **macOS** *(Apple Silicon M1–M4)* | [`Travia-v1.7.0-mac.dmg`](https://github.com/bmark93/Travia-Studio/releases/download/v1.7.0/Travia-v1.7.0-mac.dmg) | Nyisd meg a `.dmg`-t → húzd a **Travia** appot az **Applications** mappába → indítsd el! |
+| **Windows** *(64-bit)* | [`Travia-v1.7.0-win64.zip`](https://github.com/bmark93/Travia-Studio/releases/download/v1.7.0/Travia-v1.7.0-win64.zip) | Csomagold ki a `.zip`-et egy tetszőleges mappába → indítsd el a **`Travia.exe`** fájlt! |
+
+*(Korábbi kiadások: [Összes kiadás →](https://github.com/bmark93/Travia-Studio/releases))*
 
 ---
 
@@ -47,8 +49,8 @@ Mivel független hobby kiadásról van szó, az első indításkor a rendszer eg
 
 ## Funkciók
 
-- **3D TV Stúdió & műsorvezető** — látványos 3D stúdió, 8 játszható karakter, dinamikus kameramozgások, Piramis finálé.
-- **Magyar & angol kérdésbank** — 240 beépített kérdés + Touch Sorting & Linking kihívások + 20 Tudás Tekercse (100% offline működés).
+- **3D TV Stúdió & műsorvezető** — látványos 3D stúdió, **Bagoly műsorvezető** + 8 játszható karakter (7/8 teljesen új 2K PBR karakter: Űrhajós, Séf, Detektív, Tündér, Macska varázsló, Robot, Nyuszi popsztár), dinamikus kameramozgások, Piramis finálé.
+- **Magyar & angol kérdésbank** — **2,478 beépített kérdés** (**2,318 magyar + 160 angol**, 10 kategóriában) + Touch Sorting & Linking kihívások + 20 Tudás Tekercse (100% offline működés).
 - **Élő AR szelfifilter** — karakterre szabott valós idejű maszkok közvetlenül a telefon kameráján.
-- **Szabotázsok (kétlépcsős választással)** — Takony, Fagyasztás, Bombák (támadó szelfi stun!), Betűevők.
+- **Szabotázsok (kétlépcsős választással)** — Takony, Fagyasztás, Bombák (támadó szelfi stun!), Betűevők, Cipzár.
 - **Opcionális AI kérdések** — ha indításkor a környezetedben meg van adva a `DEEPSEEK_API_KEY` környezeti változó, egyedi AI kérdéseket is generál.
